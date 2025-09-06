@@ -1,0 +1,24 @@
+/* src/index.css */
+
+/* Patient Style */
+@import "./styles/patient/base.css";
+@import "./styles/patient/auth.css";
+@import "./styles/patient/dashboard.css";
+@import "./styles/patient/appointments.css";
+@import "./styles/patient/bookappointment.css";
+@import "./styles/patient/records.css";
+@import "./styles/patient/prescriptions.css";
+@import "./styles/patient/payments.css";
+@import "./styles/patient/components.css";
+@import "./styles/patient/messages.css";
+
+/*Provider Style*/
+@import "./styles/provider/base.css";
+@import "./styles/provider/providerdashboard.css";
+@import "./styles/provider/providercard.css";
+@import "./styles/provider/appointmentlist.css";
+@import "./styles/provider/patientlist.css";
+@import "./styles/provider/providermessages.css";
+@import "./styles/provider/medicalrecords.css";
+@import "./styles/provider/prescription.css";
+@import "./styles/provider/availability.css";

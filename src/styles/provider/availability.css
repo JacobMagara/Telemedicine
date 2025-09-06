@@ -1,0 +1,319 @@
+/* Availability Styles */
+.availability-container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.availability-header {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  color: white;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header-content h2 {
+  margin: 12px 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.header-content p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 16px;
+}
+
+.header-icon {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.availability-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.availability-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.availability-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.availability-table th {
+  text-align: left;
+  padding: 16px;
+  font-weight: 600;
+  color: #4f46e5;
+  border-bottom: 2px solid #eef2ff;
+}
+
+.availability-table td {
+  padding: 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.availability-table tr:last-child td {
+  border-bottom: none;
+}
+
+.availability-table tr:hover {
+  background-color: #f8fafc;
+}
+
+.availability-table tr.available {
+  background-color: rgba(16, 185, 129, 0.05);
+}
+
+.availability-table tr.available:hover {
+  background-color: rgba(16, 185, 129, 0.08);
+}
+
+.day-column {
+  width: 20%;
+}
+
+.time-column {
+  width: 25%;
+}
+
+.status-column {
+  width: 30%;
+}
+
+.day-cell {
+  font-weight: 600;
+  color: #374151;
+}
+
+.time-input {
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 140px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.time-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.time-input:disabled {
+  background-color: #f1f5f9;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.toggle-btn:hover {
+  background-color: #f1f5f9;
+}
+
+.toggle-btn.active .toggle-icon {
+  color: #10b981;
+}
+
+.toggle-icon {
+  color: #94a3b8;
+}
+
+.toggle-status {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.availability-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.save-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(79, 70, 229, 0.3);
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(79, 70, 229, 0.4);
+}
+
+.btn-icon {
+  margin-right: 4px;
+}
+
+.availability-info {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  align-self: start;
+}
+
+.availability-info h3 {
+  margin: 0 0 16px 0;
+  color: #4f46e5;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.availability-info ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #64748b;
+}
+
+.availability-info li {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.availability-info li:last-child {
+  margin-bottom: 0;
+}
+
+.icon-spacing {
+  margin-right: 8px;
+}
+
+/* Save notification */
+.save-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.save-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.notification-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #10b981;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  font-weight: 500;
+}
+
+.checkmark {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .availability-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .availability-container {
+    padding: 16px;
+  }
+  
+  .availability-header {
+    padding: 20px;
+  }
+  
+  .header-content h2 {
+    font-size: 24px;
+  }
+  
+  .availability-card, .availability-info {
+    padding: 20px;
+  }
+  
+  .availability-table th, 
+  .availability-table td {
+    padding: 12px;
+  }
+  
+  .day-column, .time-column, .status-column {
+    width: auto;
+  }
+  
+  .toggle-status {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .availability-table {
+    font-size: 14px;
+  }
+  
+  .availability-table th, 
+  .availability-table td {
+    padding: 8px;
+  }
+  
+  .time-input {
+    max-width: 100px;
+  }
+  
+  .save-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

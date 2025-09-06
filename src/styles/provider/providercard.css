@@ -1,0 +1,361 @@
+/* Provider Card Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.provider-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+}
+
+.provider-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.provider-card-header {
+  display: flex;
+  padding: 1.5rem;
+  position: relative;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.provider-image {
+  position: relative;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+.provider-image img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e2e8f0;
+}
+
+.online-indicator {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 14px;
+  height: 14px;
+  background: #22c55e;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.provider-info {
+  flex: 1;
+}
+
+.provider-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 0.25rem 0;
+}
+
+.provider-specialty {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #4285F4;
+  margin: 0 0 0.25rem 0;
+}
+
+.provider-qualifications {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 0 0 0.75rem 0;
+}
+
+.provider-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stars {
+  display: flex;
+  gap: 0.1rem;
+}
+
+.stars .fas.fa-star {
+  font-size: 0.9rem;
+}
+
+.stars .fas.fa-star.filled {
+  color: #f59e0b;
+}
+
+.stars .fas.fa-star.empty {
+  color: #cbd5e1;
+}
+
+.rating-value {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.rating-count {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.favorite-btn {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0.5rem;
+  border-radius: 50%;
+}
+
+.favorite-btn:hover {
+  background: #fef2f2;
+  color: #fecaca;
+}
+
+.favorite-btn.active {
+  color: #ef4444;
+}
+
+.favorite-btn.active:hover {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.provider-card-body {
+  padding: 1.5rem;
+}
+
+.provider-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat {
+  text-align: center;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.stat i {
+  font-size: 1.25rem;
+  color: #4285F4;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.stat-value {
+  display: block;
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 1.1rem;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.provider-languages {
+  margin-bottom: 1.5rem;
+}
+
+.provider-languages h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #475569;
+  margin: 0 0 0.75rem 0;
+}
+
+.language-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.language-tag {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.provider-availability {
+  background: linear-gradient(135deg, #4285F4 0%, #5c6bc0 100%);
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.provider-availability h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.provider-availability p {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.provider-card-footer {
+  display: flex;
+  padding: 1.5rem;
+  border-top: 1px solid #f1f5f9;
+  gap: 0.75rem;
+}
+
+.provider-card-footer .btn-primary,
+.provider-card-footer .btn-secondary {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.provider-card-footer .btn-primary {
+  background: linear-gradient(135deg, #4285F4 0%, #5c6bc0 100%);
+  color: white;
+  border: none;
+}
+
+.provider-card-footer .btn-primary:hover {
+  background: linear-gradient(135deg, #3367d6 0%, #4a5bb9 100%);
+  transform: translateY(-2px);
+}
+
+.provider-card-footer .btn-secondary {
+  background: white;
+  color: #4285F4;
+  border: 1px solid #e2e8f0;
+}
+
+.provider-card-footer .btn-secondary:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e0;
+}
+
+.provider-card-footer .btn-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.provider-card-footer .btn-icon:hover {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+/* Compact variant */
+.provider-card.compact {
+  max-width: 320px;
+}
+
+.provider-card.compact .provider-card-body,
+.provider-card.compact .provider-languages,
+.provider-card.compact .provider-availability {
+  display: none;
+}
+
+.provider-card.compact .provider-card-footer {
+  flex-direction: column;
+}
+
+/* List variant */
+.provider-card.list {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+}
+
+.provider-card.list .provider-card-header {
+  border-bottom: none;
+  padding: 0;
+  flex: 1;
+}
+
+.provider-card.list .provider-image img {
+  width: 60px;
+  height: 60px;
+}
+
+.provider-card.list .provider-card-footer {
+  border-top: none;
+  padding: 0;
+  flex-direction: row;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .provider-card-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .provider-image {
+    margin-right: 0;
+    margin-bottom: 1rem;
+  }
+  
+  .provider-stats {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  
+  .provider-card-footer {
+    flex-direction: column;
+  }
+  
+  .provider-card.list {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .provider-card.list .provider-card-footer {
+    flex-direction: row;
+    margin-top: 1rem;
+  }
+}
+
+/* Animation for favorite button */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.favorite-btn.active {
+  animation: pulse 0.5s ease;
+}

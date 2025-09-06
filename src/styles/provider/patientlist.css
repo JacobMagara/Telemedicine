@@ -1,0 +1,509 @@
+/* Patient List Styles for Provider Interface */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.patient-list-provider {
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.patient-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.patient-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-box i {
+  position: absolute;
+  left: 12px;
+  color: #94a3b8;
+}
+
+.search-box input {
+  padding: 0.7rem 1rem 0.7rem 2.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  width: 300px;
+  transition: all 0.2s ease;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #4285F4;
+  box-shadow: 0 0 0 3px rgba(66, 133, 244, 0.2);
+}
+
+.view-toggle {
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.view-toggle button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.view-toggle button.active {
+  background: #fff;
+  color: #4285F4;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.status-filters {
+  display: flex;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  overflow-x: auto;
+}
+
+.status-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.status-filter.active {
+  color: #4285F4;
+  border-bottom-color: #4285F4;
+}
+
+.status-filter .filter-count {
+  background: #f1f5f9;
+  color: #64748b;
+  padding: 0.1rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+.status-filter.active .filter-count {
+  background: #4285F4;
+  color: white;
+}
+
+.patient-list-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1.5fr 1fr;
+  padding: 1rem 1.5rem;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.header-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  padding: 0 0.5rem;
+}
+
+.header-cell:hover {
+  color: #4285F4;
+}
+
+.header-cell.sorted {
+  color: #4285F4;
+}
+
+.header-cell.actions {
+  cursor: default;
+}
+
+.header-cell.actions:hover {
+  color: #475569;
+}
+
+.patients-container {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.patient-item {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1.5fr 1fr;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #f1f5f9;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.patient-item:hover {
+  background: #f8fafc;
+}
+
+.patient-item:last-child {
+  border-bottom: none;
+}
+
+.patient-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.patient-avatar {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4285F4, #5c6bc0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.patient-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.online-indicator {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 12px;
+  height: 12px;
+  background: #22c55e;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.patient-details h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 0.3rem 0;
+}
+
+.patient-details p {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 0 0 0.2rem 0;
+}
+
+.patient-age {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.patient-age span {
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.patient-age .gender {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.patient-appointment {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.last-appointment,
+.next-appointment {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.last-appointment .label,
+.next-appointment .label {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.last-appointment .date,
+.next-appointment .date {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.patient-status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.status-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.patient-conditions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.condition-tag {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 0.2rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.more-conditions {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.patient-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.patient-actions button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-message {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.btn-message:hover {
+  background: #bae6fd;
+}
+
+.btn-records {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.btn-records:hover {
+  background: #bbf7d0;
+}
+
+.btn-start {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.btn-start:hover {
+  background: #fde68a;
+}
+
+.patient-list-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.pagination-info {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.pagination-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #64748b;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  border-color: #cbd5e0;
+  color: #475569;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-page {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #64748b;
+}
+
+.empty-state i {
+  font-size: 3rem;
+  color: #cbd5e1;
+  margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+  font-size: 1.2rem;
+  color: #475569;
+  margin: 0 0 0.5rem 0;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .patient-list-header,
+  .patient-item {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  
+  .patient-appointment,
+  .patient-status {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .patient-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .header-controls {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .search-box input {
+    width: 100%;
+  }
+  
+  .status-filters {
+    padding: 0 1rem;
+  }
+  
+  .status-filter {
+    padding: 1rem;
+  }
+  
+  .patient-list-header {
+    display: none;
+  }
+  
+  .patient-item {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin: 0 1rem 1rem 1rem;
+  }
+  
+  .patient-appointment,
+  .patient-status {
+    grid-column: span 1;
+  }
+  
+  .patient-actions {
+    justify-content: flex-start;
+  }
+  
+  .patient-list-footer {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .patient-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .patient-appointment {
+    flex-direction: column;
+  }
+}
